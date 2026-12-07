@@ -1,5 +1,4 @@
-<<<<<<< Updated upstream
-=======
+
 
 def predict_energy_demand(trips, owner_id):
 
