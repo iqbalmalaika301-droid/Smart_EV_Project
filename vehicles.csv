@@ -1,3 +1,4 @@
 Vehicle ID,Owner ID,Model,Battery Capacity (kWh),Efficiency (Wh/km)
 0001,2,hyundai,30.0,13.0
 0002,2,tesla,35.0,14.0
+0003,003,HYundai,15.0,20.0

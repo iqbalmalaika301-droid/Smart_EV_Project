@@ -2,8 +2,13 @@ import billing
 import models
 import simulation
 import storage
+<<<<<<< Updated upstream
 import utils
 import visualization
+=======
+import utils 
+import prediction 
+>>>>>>> Stashed changes
 
 
 def get_user_energy_totals(trips, owner_id, month_filter=None):
@@ -122,9 +127,10 @@ def customer_menu(current_user, users, vehicles, tariff_rows, trips):
             print("Visualization section")
 
         elif choice == 6:
-            print("Calculating energy usage")
-
-        elif choice == 7:
+            print("\n===== ENERGY DEMAND PREDICTION =====")
+            prediction.predict_energy_demand(trips,current_user[0],tariff_rows)
+           
+        elif choice == 7: 
             break
 
 
