@@ -2,13 +2,11 @@ import billing
 import models
 import simulation
 import storage
-<<<<<<< Updated upstream
 import utils
 import visualization
-=======
 import utils 
 import prediction 
->>>>>>> Stashed changes
+
 
 
 def get_user_energy_totals(trips, owner_id, month_filter=None):
