@@ -47,4 +47,4 @@ def predict_energy_demand(trips, owner_id):
           round(average_energy, 2), "kWh")
 
     return average_energy
->>>>>>> Stashed changes
+
