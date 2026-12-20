@@ -1,141 +1,59 @@
 import utils
 
+def make_new_id(rows):
+    biggest = 0
+    for r in rows:
+        if len(r) > 0 and str(r[0]).isdigit():
+            num = int(r[0])
+            if num > biggest:
+                biggest = num
+    new_num = biggest + 1
+    if len(rows) + 1 > new_num:
+        new_num = len(rows) + 1
+    word = str(new_num)
+    while len(word) < 4:
+        word = "0" + word
+    return word
 
-def generate_next_user_id(existing_users):
-    if not existing_users:
-        return "0001"
-
-    max_id = 0
-    for user in existing_users:
-        if user and str(user[0]).isdigit():
-            user_num = int(user[0])
-            if user_num > max_id:
-                max_id = user_num
-
-    next_id = max(max_id + 1, len(existing_users) + 1)
-    return f"{next_id:04d}"
-
-
-def validate_role(role):
-    return role in ["ADMIN", "CUSTOMER"]
-
-
-def register_user(existing_users):
-    print("\n===== USER REGISTRATION =====")
-
-    name = utils.get_non_empty_input("Enter Name: ")
-    email = utils.get_valid_email("Enter Email: ")
-    password = utils.prompt_valid_password("Enter Password: ")
-    role = utils.get_non_empty_input("Enter Role (ADMIN/CUSTOMER): ").upper()
-
-    if not validate_role(role):
-        print("Invalid role. Enter ADMIN or CUSTOMER.")
+def register_user(users):
+    print("\n--- NEW USER ---")
+    name = utils.get_non_empty_input("Name: ")
+    email = utils.get_valid_email("Email: ")
+    pw = utils.prompt_valid_password("Password: ")
+    role = utils.get_non_empty_input("Role (ADMIN or CUSTOMER): ").upper()
+    if role != "ADMIN" and role != "CUSTOMER":
+        print("Please type ADMIN or CUSTOMER.")
         return None
+    new_id = make_new_id(users)
+    print("User created! ID:", new_id)
+    return [new_id, name, email, pw, role]
 
-    user_id = generate_next_user_id(existing_users)
-    print("Registration successful")
-    return [user_id, name, email, password, role]
+def display_user(u):
+    if u is not None:
+        print("ID:", u[0], "| Name:", u[1], "| Email:", u[2], "| Role:", u[4])
 
+def register_vehicle(vehicles, owner_id=None):
+    print("\n--- NEW VEHICLE ---")
+    vehicle_id = make_new_id(vehicles)
+    if owner_id is None:
+        owner_id = utils.get_non_empty_input("Owner ID: ")
+    name = utils.get_min_length_string("Vehicle Model: ", 5)
+    battery = utils.get_positive_float("Battery Size (kWh): ")
+    power_use = utils.get_positive_float("Power Used per km (Wh/km): ")
+    print("Vehicle added! Vehicle ID:", vehicle_id)
+    return [vehicle_id, owner_id, name, battery, power_use]
 
-def display_user(user_data):
-    if user_data is not None:
-        print("\n===== USER DETAILS =====")
-        print("User ID:", user_data[0])
-        print("Name:", user_data[1])
-        print("Email:", user_data[2])
-        print("Role:", user_data[4])
+def display_vehicle(v):
+    if v is not None:
+        print("Vehicle ID:", v[0], "| Owner:", v[1], "| Model:", v[2], "| Battery:", v[3], "kWh | Power:", v[4], "Wh/km")
 
-
-def register_vehicle():
-    print("\n===== VEHICLE REGISTRATION =====")
-
-    vehicle_id = utils.get_non_empty_input("Enter Vehicle ID: ")
-    owner_id = utils.get_non_empty_input("Enter Owner ID: ")
-    model = utils.get_min_length_string("Enter Vehicle Model: ", 5)
-    battery_capacity = utils.get_positive_float("Enter Battery Capacity (kWh): ")
-    efficiency = utils.get_positive_float("Enter Energy Efficiency (Wh/km): ")
-
-    print("Vehicle registered successfully")
-    return [
-        vehicle_id,
-        owner_id,
-        model,
-        battery_capacity,
-        efficiency
-    ]
-
-
-def display_vehicle(vehicle_data):
-    if vehicle_data is not None:
-        print("\n===== VEHICLE DETAILS =====")
-        print("Vehicle ID:", vehicle_data[0])
-        print("Owner ID:", vehicle_data[1])
-        print("Model:", vehicle_data[2])
-        print("Battery Capacity:", vehicle_data[3], "kWh")
-        print("Efficiency:", vehicle_data[4], "Wh/km")
-
-
-def calculate_range(battery_capacity, efficiency):
-    if battery_capacity > 0 and efficiency > 0:
-        return (battery_capacity * 1000) / efficiency
-    return 0
-
-
-# Energy (kWh) used over a trip of distance_km
-def calculate_energy_from_distance(distance_km, efficiency_wh_per_km):
-    if distance_km >= 0 and efficiency_wh_per_km > 0:
-        return (distance_km * efficiency_wh_per_km) / 1000
-    return 0
-
-
-
-def verify_credentials(users, identifier, password, required_role):
-    target_id = identifier.strip().lower()
-    target_role = required_role.strip().upper()
-
-    for row in users:
-        if len(row) >= 5:
-            stored_user_id = str(row[0]).strip().lower()
-            stored_email = str(row[2]).strip().lower()
-            stored_password = str(row[3]).strip()
-            stored_role = str(row[4]).strip().upper()
-
-            matches_user = (target_id == stored_user_id) or (target_id == stored_email)
-            if matches_user and password == stored_password and stored_role == target_role:
-                return row
-
+def verify_credentials(users, login_name, password, role):
+    my_id = utils.fix_id(login_name)
+    my_email = login_name.strip().lower()
+    my_role = role.strip().upper()
+    for u in users:
+        if len(u) >= 5:
+            if utils.fix_id(u[0]) == my_id or u[2].strip().lower() == my_email:
+                if password == u[3].strip() and u[4].strip().upper() == my_role:
+                    return u
     return None
-
-
-def generate_next_vehicle_id(existing_vehicles):
-    if not existing_vehicles:
-        return "0001"
-
-    max_id = 0
-    for vehicle in existing_vehicles:
-        if vehicle and str(vehicle[0]).isdigit():
-            vehicle_num = int(vehicle[0])
-            if vehicle_num > max_id:
-                max_id = vehicle_num
-
-    next_id = max(max_id + 1, len(existing_vehicles) + 1)
-    return f"{next_id:04d}"
-
-
-def register_vehicle(existing_vehicles):
-    print("\n===== VEHICLE REGISTRATION =====")
-
-    vehicle_id = generate_next_vehicle_id(existing_vehicles)
-    owner_id = utils.get_non_empty_input("Enter Owner ID: ")
-    model = utils.get_min_length_string("Enter Vehicle Model: ", 5)
-    battery_capacity = utils.get_positive_float("Enter Battery Capacity (kWh): ")
-    efficiency = utils.get_positive_float("Enter Energy Efficiency (Wh/km): ")
-
-    print("Vehicle registered successfully. Assigned Vehicle ID:", vehicle_id)
-    return [
-        vehicle_id,
-        owner_id,
-        model,
-        battery_capacity,
-        efficiency
-    ]

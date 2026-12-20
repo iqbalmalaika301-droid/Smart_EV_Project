@@ -1,4 +1,50 @@
 Vehicle ID,Owner ID,Model,Battery Capacity (kWh),Efficiency (Wh/km)
-0001,2,hyundai,30.0,13.0
-0002,2,tesla,35.0,14.0
-0003,003,HYundai,15.0,20.0
+0001,0001,Tesla Model 3 Standard,60.0,145.0
+0002,0001,MG4 EV Trophy,64.0,155.0
+0003,0002,BYD Seal Performance,82.5,175.0
+0004,0002,BYD Atto 3 Extended,60.5,160.0
+0005,0003,Audi Q4 e-tron,82.0,182.0
+0006,0003,Nissan Leaf e+,62.0,162.0
+0007,0004,BMW i4 eDrive40,83.9,178.0
+0008,0004,Hyundai Ioniq 5,72.6,168.0
+0009,0005,Tesla Model 3 Standard,60.0,145.0
+0010,0005,Tesla Model Y Long Range,75.0,165.0
+0011,0006,BYD Seal Performance,82.5,175.0
+0012,0006,Nissan Leaf e+,62.0,162.0
+0013,0007,Nissan Leaf e+,62.0,162.0
+0014,0007,BYD Seal Performance,82.5,175.0
+0015,0008,BYD Seal Performance,82.5,175.0
+0016,0008,Kia EV6 GT-Line,77.4,172.0
+0017,0008,BMW i4 eDrive40,83.9,178.0
+0018,0009,Tesla Model 3 Standard,60.0,145.0
+0019,0009,BYD Atto 3 Extended,60.5,160.0
+0020,0009,Hyundai Ioniq 5,72.6,168.0
+0021,0010,MG4 EV Trophy,64.0,155.0
+0022,0010,BYD Atto 3 Extended,60.5,160.0
+0023,0010,BYD Seal Performance,82.5,175.0
+0024,0011,Tesla Model Y Long Range,75.0,165.0
+0025,0011,ORA Good Cat 500,63.1,150.0
+0026,0011,Hyundai Ioniq 5,72.6,168.0
+0027,0012,MG ZS EV Essence,50.3,170.0
+0028,0012,ORA Good Cat 500,63.1,150.0
+0029,0013,Tesla Model 3 Standard,60.0,145.0
+0030,0013,Kia EV6 GT-Line,77.4,172.0
+0031,0013,Nissan Leaf e+,62.0,162.0
+0032,0014,Hyundai Ioniq 5,72.6,168.0
+0033,0014,Tesla Model Y Long Range,75.0,165.0
+0034,0015,Audi Q4 e-tron,82.0,182.0
+0035,0015,BMW i4 eDrive40,83.9,178.0
+0036,0015,MG ZS EV Essence,50.3,170.0
+0037,0016,ORA Good Cat 500,63.1,150.0
+0038,0016,Tesla Model Y Long Range,75.0,165.0
+0039,0017,Audi Q4 e-tron,82.0,182.0
+0040,0017,BYD Seal Performance,82.5,175.0
+0041,0018,Tesla Model Y Long Range,75.0,165.0
+0042,0018,BYD Seal Performance,82.5,175.0
+0043,0018,ORA Good Cat 500,63.1,150.0
+0044,0019,MG4 EV Trophy,64.0,155.0
+0045,0019,Kia EV6 GT-Line,77.4,172.0
+0046,0019,MG ZS EV Essence,50.3,170.0
+0047,0020,MG ZS EV Essence,50.3,170.0
+0048,0020,ORA Good Cat 500,63.1,150.0
+0049,3,cybertruck tesla,88.5,90.0

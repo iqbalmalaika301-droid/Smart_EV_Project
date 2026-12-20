@@ -1,4 +1,22 @@
 User ID,Name,Email,Password,Role
-1,Swebah,swebahehsan,Swebah2001,ADMIN
-2,Swebah,swebah@gmail.com,Swebah2001,CUSTOMER
-0003,Malaika Iqbal,iqbalmalaika301@gmail.com,Malaika301,CUSTOMER
+1,Ayesha Khan,ayesha.khan@evmail.pk,PassAyesha@101,ADMIN
+2,Bilal Ahmed,bilal.ahmed@evmail.pk,PassBilal@102,ADMIN
+3,Zainab Malik,zainab.malik@evmail.pk,PassZainab@103,CUSTOMER
+4,Hamza Raza,hamza.raza@evmail.pk,PassHamza@104,CUSTOMER
+5,Fatima Tariq,fatima.tariq@evmail.pk,PassFatima@105,CUSTOMER
+6,Usman Sheikh,usman.sheikh@evmail.pk,PassUsman@106,CUSTOMER
+7,Hira Siddiqui,hira.siddiqui@evmail.pk,PassHira@107,CUSTOMER
+8,Taimoor Chaudhry,taimoor.chaudhry@evmail.pk,PassTaimoor@108,CUSTOMER
+9,Mahnoor Farooq,mahnoor.farooq@evmail.pk,PassMahnoor@109,CUSTOMER
+10,Ali Butt,ali.butt@evmail.pk,PassAli@110,CUSTOMER
+11,Sana Javed,sana.javed@evmail.pk,PassSana@111,CUSTOMER
+12,Omar Mirza,omar.mirza@evmail.pk,PassOmar@112,CUSTOMER
+13,Maryam Qureshi,maryam.qureshi@evmail.pk,PassMaryam@113,CUSTOMER
+14,Daniyal Hassan,daniyal.hassan@evmail.pk,PassDaniyal@114,CUSTOMER
+15,Laiba Iqbal,laiba.iqbal@evmail.pk,PassLaiba@115,CUSTOMER
+16,Saad Nawaz,saad.nawaz@evmail.pk,PassSaad@116,CUSTOMER
+17,Amna Baig,amna.baig@evmail.pk,PassAmna@117,CUSTOMER
+18,Raza Zafar,raza.zafar@evmail.pk,PassRaza@118,CUSTOMER
+19,Khadija Aslam,khadija.aslam@evmail.pk,PassKhadija@119,CUSTOMER
+20,Haris Yousaf,haris.yousaf@evmail.pk,PassHaris@120,CUSTOMER
+0021,Malaika Iqbal,iqbalmalaika@gmail.com,MalaikaIqbal301,ADMIN

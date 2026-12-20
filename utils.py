@@ -1,195 +1,116 @@
 from datetime import datetime
+import sys
 
-#Enter menu choice within 
-def enter_menu_choice(message: str) -> int:
-  print(message)
+def stop_if_zero(text):
+    if str(text).strip() == "0":
+        print("\n0 entered. Goodbye!")
+        sys.exit(0)
 
-  # Keep prompting until a whole number strictly between 0 and 10 is entered
-  while True:
-    raw_choice = input("Enter a choice: ")
+def fix_id(text):
+    word = str(text).strip().replace(".0", "")
+    if word.isdigit():
+        word = word.lstrip("0")
+        if word == "":
+            return "0"
+    return word.lower()
 
-    if not raw_choice.isdigit():
-      print("Invalid input. Enter a whole number between 0 and 10.")
-      continue
-
-    choice = int(raw_choice)
-
-    # Exclude 0 and 10 (valid values are 1 through 9)
-    if choice <= 0 or choice >= 10:
-      print("Choice must be greater than 0 and less than 10. Try again.")
-      continue
-
-    return choice
-def get_non_empty_input(message):
-    value = input(message).strip()
-
-    while value == "":
-        print("This field cannot be empty.")
-        value = input(message).strip()
-
-    return value
-
-
-def get_positive_float(message):
-    while True:
+def fix_date(text):
+    word = str(text).strip()
+    for f in ["%Y-%m-%d", "%d/%m/%Y", "%Y/%m/%d", "%m/%d/%Y", "%d-%m-%Y"]:
         try:
-            value = float(input(message))
-
-            if value > 0:
-                return value
-
-            print("Enter a value greater than zero.")
-
+            return datetime.strptime(word, f).strftime("%Y-%m-%d")
         except ValueError:
-            print("Please enter a valid number.")
+            pass
+    return word
 
-
-def get_positive_int(message):
+def get_non_empty_input(question):
     while True:
+        answer = input(question).strip()
+        stop_if_zero(answer)
+        if answer != "":
+            return answer
+        print("Please type something.")
+
+def get_positive_float(question):
+    while True:
+        answer = input(question).strip()
+        stop_if_zero(answer)
         try:
-            value = int(input(message))
-
-            if value > 0:
-                return value
-
-            print("Enter a whole number greater than zero.")
-
+            num = float(answer)
+            if num > 0:
+                return num
         except ValueError:
-            print("Please enter a valid whole number.")
+            pass
+        print("Type a number bigger than 0.")
 
-
-def get_value_in_range(message, minimum, maximum):
+def get_value_in_range(question, small, big):
     while True:
+        answer = input(question).strip()
+        stop_if_zero(answer)
         try:
-            value = int(input(message))
-
-            if minimum <= value <= maximum:
-                return value
-
-            print("Enter a value between", minimum, "and", maximum)
-
+            num = int(answer)
+            if small <= num <= big:
+                return num
         except ValueError:
-            print("Please enter a valid number.")
+            pass
+        print("Type a number from", small, "to", big)
 
-
-def get_date(message):
+def get_date(question):
     while True:
-        value = input(message).strip()
-
+        answer = input(question).strip()
+        stop_if_zero(answer)
         try:
-            datetime.strptime(value, "%Y-%m-%d")
-            return value
-
+            return datetime.strptime(answer, "%Y-%m-%d").strftime("%Y-%m-%d")
         except ValueError:
-            print("Enter the date in YYYY-MM-DD format.")
+            print("Use YYYY-MM-DD (example: 2026-08-15).")
 
-
-def get_month(message):
+def get_month(question):
     while True:
-        value = input(message).strip()
-
+        answer = input(question).strip()
+        stop_if_zero(answer)
         try:
-            datetime.strptime(value, "%Y-%m")
-            return value
-
+            return datetime.strptime(answer, "%Y-%m").strftime("%Y-%m")
         except ValueError:
-            print("Enter the month in YYYY-MM format.")
+            print("Use YYYY-MM (example: 2026-08).")
 
-
-def confirm_action(message):
-    answer = input(message + " (y/n): ").strip().lower()
-
-    while answer not in ["y", "n"]:
-        print("Enter y or n.")
-        answer = input(message + " (y/n): ").strip().lower()
-
-    return answer == "y"
-
-
-def format_money(amount):
-    return "Rs. " + format(amount, ".2f")
-
-
-def format_energy(amount):
-    return format(amount, ".2f") + " kWh"
-
-#Get email in the right format
-
-def get_valid_email(message: str) -> str:
-  print(message)
-
-  while True:
-    email = input()
-
-    # Require exactly one '@' and no spaces
-    if email.count("@") != 1 or " " in email:
-      print("Invalid email format. Try again.")
-      continue
-
-    local, domain = email.split("@")
-
-    # Check that the local part is not empty and does not start or end with a dot
-    if local == "" or local[0] == "." or local[-1] == ".":
-      print("Invalid email format. Try again.")
-      continue
-
-    # Require at least one dot in the domain and no leading or trailing dot
-    if "." not in domain or domain[0] == "." or domain[-1] == ".":
-      print("Invalid email format. Try again.")
-      continue
-
-    print("Email accepted.")
-    return email
-
-#Get password in the right format 
-def prompt_valid_password(message: str) -> str:
-  print(message)
-
-  while True:
-    password = input()
-
-    has_min_length = len(password) >= 8
-    has_upper = any(char.isupper() for char in password)
-    has_lower = any(char.islower() for char in password)
-
-    if has_min_length and has_upper and has_lower:
-      print("Password accepted.")
-      return password
-
-    missing = []
-    if not has_min_length:
-      missing.append("at least 8 characters")
-    if not has_upper:
-      missing.append("one uppercase letter")
-    if not has_lower:
-      missing.append("one lowercase letter")
-
-    print(f"Invalid password. Missing: {', '.join(missing)}. Try again.")
-
-
-
-def get_min_length_string(message: str, min_length: int) -> str:
-  print(message)
-
-  while True:
-    value = input()
-
-    if len(value) >= min_length:
-      return value
-
-    print(f"Input must be at least {min_length} characters long. Try again.")
-
-
-
-
-
-
-
-def get_alpha_string(message):
+def confirm_action(question):
     while True:
-        value = input(message).strip()
+        answer = input(question + " (y/n): ").strip().lower()
+        stop_if_zero(answer)
+        if answer == "y":
+            return True
+        if answer == "n":
+            return False
+        print("Type y or n.")
 
-        if value != "" and value.replace(" ", "").isalpha():
-            return value
+def get_valid_email(question):
+    while True:
+        email = input(question).strip()
+        stop_if_zero(email)
+        if "@" in email and "." in email and " " not in email:
+            print("Email saved.")
+            return email
+        print("Invalid email. Try again.")
 
-        print("Enter letters only (no numbers or symbols).")
+def prompt_valid_password(question):
+    while True:
+        pw = input(question)
+        stop_if_zero(pw)
+        if len(pw) >= 8 and pw != pw.lower() and pw != pw.upper():
+            print("Password saved.")
+            return pw
+        print("Use 8+ letters with 1 BIG letter and 1 small letter.")
+
+def get_min_length_string(question, min_size):
+    while True:
+        answer = input(question).strip()
+        stop_if_zero(answer)
+        if len(answer) >= min_size:
+            return answer
+        print("Type at least", min_size, "letters.")
+
+def format_money(money):
+    return "Rs. " + str(round(money, 2))
+
+def format_energy(units):
+    return str(round(units, 2)) + " kWh"

@@ -1,159 +1,77 @@
-import models
-import tariff
+import billing
 import utils
 
+def get_user_vehicles(vehicles, owner_id):
+    my_id = utils.fix_id(owner_id)
+    my_vehicles = []
+    for v in vehicles:
+        if len(v) >= 5 and utils.fix_id(v[1]) == my_id:
+            my_vehicles.append(v)
+    return my_vehicles
 
-def simulate_trip(
-    vehicle_data,
-    start,
-    destination,
-    distance,
-    battery_percentage,
-    charge_hour=None,
-    tariff_rows=None,
-    monthly_units_so_far=0.0,
-):
-    vehicle_id = vehicle_data[0]
-    vehicle_model = vehicle_data[2]
-    battery_capacity = float(vehicle_data[3])
-    efficiency = float(vehicle_data[4])
-
-    if distance <= 0:
-        print("Invalid distance!")
+def run_trip_simulation(vehicles, owner_id, price_list=None, old_units=0.0):
+    print("\n--- NEW TRIP ---")
+    my_vehicles = get_user_vehicles(vehicles, owner_id)
+    if len(my_vehicles) == 0:
+        print("You have no vehicles yet. Add a vehicle first!")
         return None
 
-    if battery_percentage <= 0 or battery_percentage > 100:
-        print("Invalid battery percentage!")
-        return None
+    num = 1
+    for v in my_vehicles:
+        print(num, ".", v[2], "(ID:", v[0], "| Power:", v[4], "Wh/km)")
+        num += 1
 
-    if not start or not destination:
-        print("Location cannot be empty!")
-        return None
+    pick = utils.get_value_in_range("Pick vehicle number: ", 1, len(my_vehicles))
+    vehicle = my_vehicles[pick - 1]
+    vehicle_id = str(vehicle[0]).strip()
+    vehicle_name = str(vehicle[2]).strip()
+    power_use = float(vehicle[4])
 
-    available_energy = battery_capacity * battery_percentage / 100
-    energy_consumed = (distance * efficiency) / 1000
-    remaining_energy = available_energy - energy_consumed
-    possible_range = models.calculate_range(available_energy, efficiency)
+    date = utils.get_date("Trip Date (YYYY-MM-DD): ")
+    hour = utils.get_value_in_range("Charging Hour (0 to 23): ", 0, 23)
+    start = utils.get_non_empty_input("Start Place: ")
+    end = utils.get_non_empty_input("End Place: ")
+    km = utils.get_positive_float("Distance (km): ")
 
-    print("\n======= EV TRIP SIMULATION =======")
-    print("Vehicle ID:", vehicle_id)
-    print("Vehicle Model:", vehicle_model)
-    print("Starting Location:", start)
-    print("Destination:", destination)
-    print("Trip Distance:", distance, "km")
-    print("Starting Battery:", battery_percentage, "%")
-    print("Available Energy:", round(available_energy, 2), "kWh")
-    print("Required Energy:", round(energy_consumed, 2), "kWh")
-    print("Estimated Range:", round(possible_range, 2), "km")
+    units = round((km * power_use) / 1000.0, 2)
 
-    if energy_consumed > available_energy:
-        print("\nInsufficient Battery!")
-        print("Your vehicle cannot complete this trip.")
-        return {
-            "status": "Failed",
-            "vehicle_id": vehicle_id,
-            "distance": distance,
-            "energy_consumed": energy_consumed,
-        }
+    peak_start = 18
+    peak_end = 22
+    if price_list is not None and len(price_list) > 0:
+        peak_start = int(price_list[0][6])
+        peak_end = int(price_list[0][7])
 
-    remaining_percentage = (remaining_energy / battery_capacity) * 100
-    print("\nTrip Simulation Successful!")
-    print("Energy Consumed:", round(energy_consumed, 2), "kWh")
-    print("Remaining Energy:", round(remaining_energy, 2), "kWh")
-    print("Remaining Battery:", round(remaining_percentage, 2), "%")
+    if peak_start <= hour < peak_end:
+        time_type = "Peak"
+        peak_units = units
+        normal_units = 0.0
+    else:
+        time_type = "Off-Peak"
+        peak_units = 0.0
+        normal_units = units
 
-    estimated_charge_cost = None
-    peak_kwh = 0.0
-    offpeak_kwh = 0.0
+    print("\nTrip Summary:", vehicle_name, "|", start, "to", end, "|", km, "km")
+    print("Energy Used :", utils.format_energy(units), "(" + time_type + ")")
 
-    if charge_hour is not None and tariff_rows:
-        projected_units = monthly_units_so_far + energy_consumed
-        tariff_row = tariff.get_tariff_for_units(projected_units, tariff_rows)
-        if tariff_row is not None:
-            if tariff.is_peak_hour(charge_hour, tariff_row):
-                peak_kwh = energy_consumed
-            else:
-                offpeak_kwh = energy_consumed
+    if price_list is not None:
+        preview = billing.calculate_bill_summary(peak_units, normal_units, price_list)
+        if preview is not None:
+            print("Total Month Units :", utils.format_energy(old_units + units))
+            print("Trip Cost         :", utils.format_money(preview["total_bill"]))
 
-            estimated_charge_cost = tariff.calculate_energy_charge(
-                peak_kwh, offpeak_kwh, projected_units, tariff_rows
-            )
-            if estimated_charge_cost is not None:
-                print(
-                    "Estimated Recharge Energy Charge:",
-                    utils.format_money(estimated_charge_cost),
-                )
+    if not utils.confirm_action("Save this trip?"):
+        print("Trip not saved.")
+        return {"status": "Cancelled"}
 
     return {
         "status": "Successful",
         "vehicle_id": vehicle_id,
+        "charge_date": date,
+        "charge_hour": hour,
         "start": start,
-        "destination": destination,
-        "distance": distance,
-        "energy_consumed": energy_consumed,
-        "remaining_energy": remaining_energy,
-        "remaining_battery": remaining_percentage,
-        "charge_hour": charge_hour,
-        "peak_kwh": peak_kwh,
-        "offpeak_kwh": offpeak_kwh,
-        "estimated_charge_cost": estimated_charge_cost,
+        "destination": end,
+        "distance": km,
+        "energy_consumed": units,
+        "peak_kwh": peak_units,
+        "offpeak_kwh": normal_units,
     }
-
-
-def run_trip_simulation(vehicles, owner_id=None, tariff_rows=None, monthly_units_so_far=0.0):
-    print("\n======= START EV TRIP =======")
-
-    if not vehicles:
-        print("No registered vehicles found!")
-        return None
-
-    available_vehicles = vehicles
-    if owner_id is not None:
-        available_vehicles = [
-            v for v in vehicles if len(v) > 1 and str(v[1]).strip() == str(owner_id).strip()
-        ]
-        if not available_vehicles:
-            print("No vehicles registered under your account yet.")
-            return None
-
-    print("\nRegistered Vehicles:")
-    for vehicle in available_vehicles:
-        print("Vehicle ID:", vehicle[0])
-        print("Vehicle Model:", vehicle[2])
-        print("----------------------")
-
-    vehicle_id = utils.get_non_empty_input("Enter Vehicle ID: ")
-
-    selected_vehicle = None
-    for vehicle in available_vehicles:
-        if vehicle[0] == vehicle_id:
-            selected_vehicle = vehicle
-            break
-
-    if selected_vehicle is None:
-        print("Vehicle not found!")
-        return None
-
-    start = utils.get_alpha_string("Enter Starting Location: ")
-    destination = utils.get_alpha_string("Enter Destination: ")
-    distance = utils.get_positive_float("Enter Trip Distance (km): ")
-    battery_percentage = utils.get_value_in_range(
-        "Enter Current Battery Percentage: ", 1, 100
-    )
-
-    charge_hour = None
-    if tariff_rows:
-        charge_hour = int(
-            utils.get_value_in_range("Enter Recharge Start Hour (0-23): ", 0, 23)
-        )
-
-    return simulate_trip(
-        selected_vehicle,
-        start,
-        destination,
-        distance,
-        battery_percentage,
-        charge_hour=charge_hour,
-        tariff_rows=tariff_rows,
-        monthly_units_so_far=monthly_units_so_far,
-    )
