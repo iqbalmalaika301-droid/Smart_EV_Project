@@ -1,0 +1,21 @@
+date,user_id,vehicle_name,alert_type,value,threshold,message
+2025-12-01,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-01,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-01,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-02,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-02,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-02,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-03,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-03,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-03,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-04,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-04,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-04,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-05,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-05,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-05,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-06,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-06,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-06,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-07,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-07,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)

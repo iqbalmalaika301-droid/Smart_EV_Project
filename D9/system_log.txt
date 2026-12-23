@@ -1,0 +1,41 @@
+2026-12-22 20:08:31 | WARN | Failed login attempt for ID: 1
+2026-12-22 20:13:37 | WARN | Failed login attempt for ID: 1
+2026-12-22 20:38:36 | INFO | User logged in: 1
+2026-12-22 20:48:07 | INFO | Admin added user Malaikaiqbal101
+2026-12-22 20:57:46 | INFO | Admin edited user 3
+2026-12-22 21:14:09 | WARN | Failed login attempt for ID: Fariya Malik
+2026-12-22 21:14:37 | INFO | User logged in: 3
+2026-12-22 21:23:04 | INFO | Simulated 29 days for user 3
+2026-12-22 21:23:48 | INFO | Simulated 23 days for user 3
+2026-12-22 21:42:23 | WARN | Failed login attempt for ID: Malaikaiqbal@101
+2026-12-22 21:43:54 | WARN | Failed login attempt for ID: Malaikaiqbal01
+2026-12-22 21:45:26 | INFO | User logged in: Malaikaiqbal101
+2026-12-22 21:52:01 | INFO | User Malaikaiqbal101 added vehicle Teslacybertruck
+2026-12-23 18:19:29 | INFO | User logged in: 1
+2026-12-23 18:26:12 | INFO | User logged in: 1
+2026-12-23 18:27:36 | INFO | Admin updated tariff rates
+2026-12-23 18:28:57 | INFO | Backup saved to backups/backup_20261223_182857
+2026-12-23 18:29:46 | INFO | User logged in: 3
+2026-12-23 18:30:36 | ERROR | Permission denied saving data/users.csv
+2026-12-23 18:33:41 | INFO | User logged in: 3
+2026-12-23 18:34:38 | INFO | User logged in: 3
+2026-12-23 18:37:21 | INFO | User logged in: Malaikaiqbal101
+2026-12-23 18:37:44 | INFO | User logged in: 1
+2026-12-23 18:38:58 | INFO | Admin edited user Malaikaiqbal101
+2026-12-23 19:24:41 | INFO | User logged in: 3
+2026-12-23 20:31:31 | WARN | Failed login attempt for ID: 3
+2026-12-23 20:31:47 | INFO | User logged in: 3
+2026-12-23 20:44:13 | INFO | User logged in: 3
+2026-12-23 20:46:46 | INFO | User 3 added vehicle Corolla24
+2026-12-23 20:47:12 | INFO | Simulated 23 days for user 3
+2026-12-23 21:09:30 | WARN | Failed login attempt for ID: 3
+2026-12-23 21:09:46 | INFO | User logged in: 3
+2026-12-23 21:56:18 | WARN | Failed login attempt for ID: 3
+2026-12-23 21:56:58 | INFO | User logged in: 2
+2026-12-23 22:06:19 | INFO | User logged in: 4
+2026-12-23 22:11:56 | WARN | Failed login attempt for ID: 3
+2026-12-23 22:12:13 | INFO | User logged in: 3
+2026-12-23 22:16:00 | INFO | Simulated 30 days for user 3
+2026-12-23 22:38:30 | INFO | User logged in: 3
+2026-12-23 22:39:43 | INFO | User logged in: 2
+2026-12-23 22:40:33 | INFO | Admin added user 6

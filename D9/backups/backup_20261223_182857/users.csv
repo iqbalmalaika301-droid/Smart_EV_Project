@@ -1,0 +1,7 @@
+user_id,name,role,password,monthly_budget,target_soc
+1,Ayesha Khan,admin,PassAyesha@101,50000.0,90.0
+2,Bilal Ahmed,admin,PassBilal@102,50000.0,90.0
+3,Fariya Malik,customer,PassFariya@430,15000.0,50.0
+4,Hamza Raza,customer,PassHamza@104,22000.0,90.0
+5,Fatima Tariq,customer,PassFatima@105,15000.0,80.0
+Malaikaiqbal101,Malaika Iqbal,customer,Iqbalmalaika301@101,5000.0,70.0

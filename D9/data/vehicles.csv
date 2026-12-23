@@ -1,0 +1,9 @@
+user_id,vehicle_name,category,battery_kwh,efficiency_wh_per_km,charger_kw,fixed_route,route_km
+3,Audi Q4 e-tron,Car,82.0,182.0,7.4,False,0.0
+3,Nissan Leaf e+,Car,62.0,162.0,3.3,False,0.0
+4,BMW i4 eDrive40,Car,83.9,178.0,11.0,False,0.0
+4,Hyundai Ioniq 5,Van,72.6,168.0,7.4,True,45.0
+5,Tesla Model 3,Car,60.0,145.0,7.4,False,0.0
+5,City E-Bike,Motorbike,3.5,45.0,1.5,True,25.0
+Malaikaiqbal101,Teslacybertruck,car,200.0,1000.0,200.0,True,170.0
+3,Corolla24,car,300.0,800.0,300.0,False,0.0

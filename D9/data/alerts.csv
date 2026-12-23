@@ -1,0 +1,138 @@
+date,user_id,vehicle_name,alert_type,value,threshold,message
+2025-12-01,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-01,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-01,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-02,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-02,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-02,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-03,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-03,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-03,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-04,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-04,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-04,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-05,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-05,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-05,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-06,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-06,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-12-06,Malaikaiqbal101,ALL,DAILY_LIMIT,155.56,60.0,Daily charging 155.56 kWh exceeded limit 60.0 kWh
+2025-12-07,Malaikaiqbal101,Teslacybertruck,RANGE,170.0,116.67,Trip 170.0 km exceeded range 116.7 km. Capped.
+2025-12-07,Malaikaiqbal101,Teslacybertruck,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-01,3,Audi Q4 e-tron,LOW_SOC,4.86,20.0,Battery SoC dropped to 4.9% (below 20.0%)
+2025-08-01,3,Nissan Leaf e+,RANGE,94.4,80.02,Trip 94.4 km exceeded range 80.0 km. Capped.
+2025-08-01,3,Nissan Leaf e+,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-01,3,Corolla24,LOW_SOC,10.27,20.0,Battery SoC dropped to 10.3% (below 20.0%)
+2025-08-01,3,ALL,DAILY_LIMIT,74.81,60.0,Daily charging 74.81 kWh exceeded limit 60.0 kWh
+2025-08-02,3,Audi Q4 e-tron,LOW_SOC,4.47,20.0,Battery SoC dropped to 4.5% (below 20.0%)
+2025-08-02,3,Nissan Leaf e+,LOW_SOC,15.53,20.0,Battery SoC dropped to 15.5% (below 20.0%)
+2025-08-02,3,Corolla24,RANGE,87.5,78.41,Trip 87.5 km exceeded range 78.4 km. Capped.
+2025-08-02,3,Corolla24,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-02,3,ALL,DAILY_LIMIT,98.7,60.0,Daily charging 98.7 kWh exceeded limit 60.0 kWh
+2025-08-03,3,Audi Q4 e-tron,LOW_SOC,17.14,20.0,Battery SoC dropped to 17.1% (below 20.0%)
+2025-08-03,3,Nissan Leaf e+,LOW_SOC,18.17,20.0,Battery SoC dropped to 18.2% (below 20.0%)
+2025-08-03,3,Corolla24,LOW_SOC,10.47,20.0,Battery SoC dropped to 10.5% (below 20.0%)
+2025-08-04,3,Audi Q4 e-tron,LOW_SOC,13.48,20.0,Battery SoC dropped to 13.5% (below 20.0%)
+2025-08-04,3,Nissan Leaf e+,RANGE,91.9,80.02,Trip 91.9 km exceeded range 80.0 km. Capped.
+2025-08-04,3,Nissan Leaf e+,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-04,3,Corolla24,LOW_SOC,7.48,20.0,Battery SoC dropped to 7.5% (below 20.0%)
+2025-08-04,3,ALL,DAILY_LIMIT,76.24,60.0,Daily charging 76.24 kWh exceeded limit 60.0 kWh
+2025-08-05,3,Audi Q4 e-tron,LOW_SOC,7.94,20.0,Battery SoC dropped to 7.9% (below 20.0%)
+2025-08-05,3,Nissan Leaf e+,LOW_SOC,3.6,20.0,Battery SoC dropped to 3.6% (below 20.0%)
+2025-08-05,3,Corolla24,LOW_SOC,9.57,20.0,Battery SoC dropped to 9.6% (below 20.0%)
+2025-08-05,3,ALL,DAILY_LIMIT,71.87,60.0,Daily charging 71.87 kWh exceeded limit 60.0 kWh
+2025-08-06,3,Audi Q4 e-tron,LOW_SOC,1.93,20.0,Battery SoC dropped to 1.9% (below 20.0%)
+2025-08-06,3,Nissan Leaf e+,LOW_SOC,14.64,20.0,Battery SoC dropped to 14.6% (below 20.0%)
+2025-08-06,3,Corolla24,LOW_SOC,14.99,20.0,Battery SoC dropped to 15.0% (below 20.0%)
+2025-08-07,3,Audi Q4 e-tron,LOW_SOC,10.62,20.0,Battery SoC dropped to 10.6% (below 20.0%)
+2025-08-07,3,Nissan Leaf e+,LOW_SOC,7.57,20.0,Battery SoC dropped to 7.6% (below 20.0%)
+2025-08-07,3,Corolla24,LOW_SOC,10.74,20.0,Battery SoC dropped to 10.7% (below 20.0%)
+2025-08-07,3,ALL,DAILY_LIMIT,62.78,60.0,Daily charging 62.78 kWh exceeded limit 60.0 kWh
+2025-08-08,3,Audi Q4 e-tron,LOW_SOC,15.09,20.0,Battery SoC dropped to 15.1% (below 20.0%)
+2025-08-08,3,Nissan Leaf e+,LOW_SOC,5.29,20.0,Battery SoC dropped to 5.3% (below 20.0%)
+2025-08-08,3,Corolla24,LOW_SOC,13.76,20.0,Battery SoC dropped to 13.8% (below 20.0%)
+2025-08-09,3,Audi Q4 e-tron,LOW_SOC,17.24,20.0,Battery SoC dropped to 17.2% (below 20.0%)
+2025-08-09,3,Nissan Leaf e+,RANGE,85.4,80.02,Trip 85.4 km exceeded range 80.0 km. Capped.
+2025-08-09,3,Nissan Leaf e+,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-09,3,Corolla24,LOW_SOC,9.04,20.0,Battery SoC dropped to 9.0% (below 20.0%)
+2025-08-09,3,ALL,DAILY_LIMIT,67.64,60.0,Daily charging 67.64 kWh exceeded limit 60.0 kWh
+2025-08-10,3,Audi Q4 e-tron,LOW_SOC,5.69,20.0,Battery SoC dropped to 5.7% (below 20.0%)
+2025-08-10,3,Nissan Leaf e+,RANGE,91.9,80.02,Trip 91.9 km exceeded range 80.0 km. Capped.
+2025-08-10,3,Nissan Leaf e+,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-10,3,Corolla24,RANGE,91.0,78.41,Trip 91.0 km exceeded range 78.4 km. Capped.
+2025-08-10,3,Corolla24,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-10,3,ALL,DAILY_LIMIT,108.28,60.0,Daily charging 108.28 kWh exceeded limit 60.0 kWh
+2025-08-11,3,Audi Q4 e-tron,LOW_SOC,16.19,20.0,Battery SoC dropped to 16.2% (below 20.0%)
+2025-08-11,3,Nissan Leaf e+,RANGE,84.2,80.02,Trip 84.2 km exceeded range 80.0 km. Capped.
+2025-08-11,3,Nissan Leaf e+,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-11,3,Corolla24,LOW_SOC,8.36,20.0,Battery SoC dropped to 8.4% (below 20.0%)
+2025-08-11,3,ALL,DAILY_LIMIT,70.84,60.0,Daily charging 70.84 kWh exceeded limit 60.0 kWh
+2025-08-12,3,Audi Q4 e-tron,LOW_SOC,8.72,20.0,Battery SoC dropped to 8.7% (below 20.0%)
+2025-08-12,3,Nissan Leaf e+,RANGE,92.9,80.02,Trip 92.9 km exceeded range 80.0 km. Capped.
+2025-08-12,3,Nissan Leaf e+,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-12,3,Corolla24,LOW_SOC,3.61,20.0,Battery SoC dropped to 3.6% (below 20.0%)
+2025-08-12,3,ALL,DAILY_LIMIT,93.49,60.0,Daily charging 93.49 kWh exceeded limit 60.0 kWh
+2025-08-13,3,Audi Q4 e-tron,LOW_SOC,9.33,20.0,Battery SoC dropped to 9.3% (below 20.0%)
+2025-08-13,3,Nissan Leaf e+,LOW_SOC,12.08,20.0,Battery SoC dropped to 12.1% (below 20.0%)
+2025-08-13,3,Corolla24,LOW_SOC,7.42,20.0,Battery SoC dropped to 7.4% (below 20.0%)
+2025-08-13,3,ALL,DAILY_LIMIT,71.9,60.0,Daily charging 71.9 kWh exceeded limit 60.0 kWh
+2025-08-14,3,Audi Q4 e-tron,LOW_SOC,18.61,20.0,Battery SoC dropped to 18.6% (below 20.0%)
+2025-08-14,3,Nissan Leaf e+,LOW_SOC,11.5,20.0,Battery SoC dropped to 11.5% (below 20.0%)
+2025-08-14,3,Corolla24,LOW_SOC,1.32,20.0,Battery SoC dropped to 1.3% (below 20.0%)
+2025-08-14,3,ALL,DAILY_LIMIT,84.18,60.0,Daily charging 84.18 kWh exceeded limit 60.0 kWh
+2025-08-15,3,Audi Q4 e-tron,LOW_SOC,2.2,20.0,Battery SoC dropped to 2.2% (below 20.0%)
+2025-08-15,3,Nissan Leaf e+,LOW_SOC,12.42,20.0,Battery SoC dropped to 12.4% (below 20.0%)
+2025-08-15,3,Corolla24,LOW_SOC,11.88,20.0,Battery SoC dropped to 11.9% (below 20.0%)
+2025-08-15,3,ALL,DAILY_LIMIT,63.3,60.0,Daily charging 63.3 kWh exceeded limit 60.0 kWh
+2025-08-16,3,Audi Q4 e-tron,LOW_SOC,18.85,20.0,Battery SoC dropped to 18.8% (below 20.0%)
+2025-08-16,3,Nissan Leaf e+,LOW_SOC,16.99,20.0,Battery SoC dropped to 17.0% (below 20.0%)
+2025-08-16,3,Corolla24,LOW_SOC,8.66,20.0,Battery SoC dropped to 8.7% (below 20.0%)
+2025-08-17,3,Audi Q4 e-tron,LOW_SOC,11.5,20.0,Battery SoC dropped to 11.5% (below 20.0%)
+2025-08-17,3,Nissan Leaf e+,LOW_SOC,1.5,20.0,Battery SoC dropped to 1.5% (below 20.0%)
+2025-08-17,3,Corolla24,LOW_SOC,15.46,20.0,Battery SoC dropped to 15.5% (below 20.0%)
+2025-08-18,3,Audi Q4 e-tron,LOW_SOC,16.65,20.0,Battery SoC dropped to 16.7% (below 20.0%)
+2025-08-18,3,Nissan Leaf e+,LOW_SOC,17.83,20.0,Battery SoC dropped to 17.8% (below 20.0%)
+2025-08-18,3,Corolla24,LOW_SOC,18.1,20.0,Battery SoC dropped to 18.1% (below 20.0%)
+2025-08-19,3,Audi Q4 e-tron,LOW_SOC,10.99,20.0,Battery SoC dropped to 11.0% (below 20.0%)
+2025-08-19,3,Nissan Leaf e+,LOW_SOC,1.1,20.0,Battery SoC dropped to 1.1% (below 20.0%)
+2025-08-19,3,Corolla24,LOW_SOC,5.61,20.0,Battery SoC dropped to 5.6% (below 20.0%)
+2025-08-19,3,ALL,DAILY_LIMIT,84.01,60.0,Daily charging 84.01 kWh exceeded limit 60.0 kWh
+2025-08-20,3,Audi Q4 e-tron,LOW_SOC,14.16,20.0,Battery SoC dropped to 14.2% (below 20.0%)
+2025-08-20,3,Nissan Leaf e+,LOW_SOC,9.72,20.0,Battery SoC dropped to 9.7% (below 20.0%)
+2025-08-20,3,Corolla24,LOW_SOC,4.61,20.0,Battery SoC dropped to 4.6% (below 20.0%)
+2025-08-20,3,ALL,DAILY_LIMIT,78.51,60.0,Daily charging 78.51 kWh exceeded limit 60.0 kWh
+2025-08-21,3,Audi Q4 e-tron,LOW_SOC,13.8,20.0,Battery SoC dropped to 13.8% (below 20.0%)
+2025-08-21,3,Nissan Leaf e+,LOW_SOC,4.0,20.0,Battery SoC dropped to 4.0% (below 20.0%)
+2025-08-21,3,Corolla24,LOW_SOC,18.13,20.0,Battery SoC dropped to 18.1% (below 20.0%)
+2025-08-22,3,Audi Q4 e-tron,LOW_SOC,4.66,20.0,Battery SoC dropped to 4.7% (below 20.0%)
+2025-08-22,3,Nissan Leaf e+,LOW_SOC,13.72,20.0,Battery SoC dropped to 13.7% (below 20.0%)
+2025-08-22,3,Corolla24,RANGE,81.7,78.41,Trip 81.7 km exceeded range 78.4 km. Capped.
+2025-08-22,3,Corolla24,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-22,3,ALL,DAILY_LIMIT,99.77,60.0,Daily charging 99.77 kWh exceeded limit 60.0 kWh
+2025-08-23,3,Audi Q4 e-tron,LOW_SOC,2.3,20.0,Battery SoC dropped to 2.3% (below 20.0%)
+2025-08-23,3,Nissan Leaf e+,LOW_SOC,11.27,20.0,Battery SoC dropped to 11.3% (below 20.0%)
+2025-08-23,3,Corolla24,RANGE,91.4,78.41,Trip 91.4 km exceeded range 78.4 km. Capped.
+2025-08-23,3,Corolla24,LOW_SOC,0.0,20.0,Battery SoC dropped to 0.0% (below 20.0%)
+2025-08-23,3,ALL,DAILY_LIMIT,103.61,60.0,Daily charging 103.61 kWh exceeded limit 60.0 kWh
+2026-12-01,3,ALL,DAILY_LIMIT,97.19,60.0,Daily charging 97.19 kWh exceeded limit 60.0 kWh
+2026-12-02,3,ALL,DAILY_LIMIT,92.11,60.0,Daily charging 92.11 kWh exceeded limit 60.0 kWh
+2026-12-03,3,ALL,DAILY_LIMIT,92.84,60.0,Daily charging 92.84 kWh exceeded limit 60.0 kWh
+2026-12-08,3,ALL,DAILY_LIMIT,110.71,60.0,Daily charging 110.71 kWh exceeded limit 60.0 kWh
+2026-12-09,3,ALL,DAILY_LIMIT,132.45,60.0,Daily charging 132.45 kWh exceeded limit 60.0 kWh
+2026-12-10,3,ALL,DAILY_LIMIT,96.03,60.0,Daily charging 96.03 kWh exceeded limit 60.0 kWh
+2026-12-11,3,ALL,DAILY_LIMIT,89.19,60.0,Daily charging 89.19 kWh exceeded limit 60.0 kWh
+2026-12-14,3,ALL,DAILY_LIMIT,79.34,60.0,Daily charging 79.34 kWh exceeded limit 60.0 kWh
+2026-12-15,3,ALL,DAILY_LIMIT,133.34,60.0,Daily charging 133.34 kWh exceeded limit 60.0 kWh
+2026-12-16,3,ALL,DAILY_LIMIT,116.1,60.0,Daily charging 116.1 kWh exceeded limit 60.0 kWh
+2026-12-17,3,ALL,DAILY_LIMIT,71.17,60.0,Daily charging 71.17 kWh exceeded limit 60.0 kWh
+2026-12-18,3,ALL,DAILY_LIMIT,94.47,60.0,Daily charging 94.47 kWh exceeded limit 60.0 kWh
+2026-12-19,3,ALL,DAILY_LIMIT,68.74,60.0,Daily charging 68.74 kWh exceeded limit 60.0 kWh
+2026-12-20,3,ALL,DAILY_LIMIT,78.86,60.0,Daily charging 78.86 kWh exceeded limit 60.0 kWh
+2026-12-21,3,ALL,DAILY_LIMIT,110.46,60.0,Daily charging 110.46 kWh exceeded limit 60.0 kWh
+2026-12-22,3,ALL,DAILY_LIMIT,79.91,60.0,Daily charging 79.91 kWh exceeded limit 60.0 kWh
+2026-12-23,3,ALL,DAILY_LIMIT,75.34,60.0,Daily charging 75.34 kWh exceeded limit 60.0 kWh
+2026-12-25,3,ALL,DAILY_LIMIT,127.56,60.0,Daily charging 127.56 kWh exceeded limit 60.0 kWh
+2026-12-26,3,ALL,DAILY_LIMIT,78.58,60.0,Daily charging 78.58 kWh exceeded limit 60.0 kWh
+2026-12-28,3,ALL,DAILY_LIMIT,97.59,60.0,Daily charging 97.59 kWh exceeded limit 60.0 kWh
+2026-12-29,3,ALL,DAILY_LIMIT,62.99,60.0,Daily charging 62.99 kWh exceeded limit 60.0 kWh
+2026-12-30,3,ALL,DAILY_LIMIT,131.12,60.0,Daily charging 131.12 kWh exceeded limit 60.0 kWh
